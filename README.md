@@ -50,6 +50,7 @@ This presentation was built using only technologies that do not rely on satellit
 flat-earth-presentation/
 ├── index.html                  # Main presentation framework
 ├── flat-earth-jump-test.html   # The Jump Test — animated proof
+├── assets/un-flag.svg          # UN flag (exhibit, public domain)
 └── README.md                   # You are here (wake up)
 ```
 
